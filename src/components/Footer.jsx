@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="footer-grid">
         <div className="footer-brand">
           <a href="#" className="logo"
-            style={{ fontFamily: "'Cormorant Garamond',serif", fontSize: '1.8rem', fontWeight: 700, textDecoration: 'none', display: 'block', marginBottom: '14px', color: 'var(--pink-mid)' }}>Tiyana Cake Shop</a>
+            style={{ fontFamily: "'Cormorant Garamond',serif", fontSize: '1.8rem', fontWeight: 700, textDecoration: 'none', display: 'block', marginBottom: '14px', color: 'var(--pink-mid)' }}>Butter Counter</a>
           <p>Artisan cakes handcrafted with love and the finest ingredients, delivered fresh to your door across Sri
             Lanka.</p>
         </div>
