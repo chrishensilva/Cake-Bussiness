@@ -351,12 +351,6 @@ nav {
   margin-bottom: 32px;
 }
 
-.hero-ctas {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-
 .btn-main {
   background: var(--pink);
   color: white;
@@ -1047,6 +1041,7 @@ nav {
   width: 90%;
   transform: scale(0.92);
   transition: transform .3s;
+  position: relative;
 }
 
 .modal-overlay.open .modal {
