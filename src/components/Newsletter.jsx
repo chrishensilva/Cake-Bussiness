@@ -2,7 +2,7 @@ import React from 'react';
 
 const Newsletter = ({ onSubscribe }) => {
   return (
-    <section className="newsletter-section reveal visible">
+    <section className="newsletter-section reveal">
       <div className="newsletter-content">
         <span className="cat-label" style={{ color: 'var(--pink)' }}>Sweet Treats in your Inbox</span>
         <h2>Join the Sweetest <em>Community</em></h2>

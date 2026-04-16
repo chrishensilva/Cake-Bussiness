@@ -51,6 +51,22 @@ function App() {
   const [toastMsg, setToastMsg] = useState('');
   const [activeCategory, setActiveCategory] = useState('gateaux');
 
+  useEffect(() => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    
+    return () => observer.disconnect();
+  }, []);
+
+
   const showToast = (msg) => {
     setToastMsg(msg);
     setTimeout(() => setToastMsg(''), 2600);
@@ -110,13 +126,13 @@ function App() {
 
         {/* HOW IT WORKS */}
         <section className="section how-it-works">
-          <div className="section-head reveal visible" style={{ justifyContent: 'center', textAlign: 'center' }}>
+          <div className="section-head reveal" style={{ justifyContent: 'center', textAlign: 'center' }}>
             <div>
               <span className="cat-label">Order Journey</span>
               <h2>Your Cake in <em>3 Easy Steps</em></h2>
             </div>
           </div>
-          <div className="how-grid reveal visible">
+          <div className="how-grid reveal">
             <div className="how-step">
               <div className="step-num">1</div>
               <span className="step-icon">🧁</span>
@@ -140,14 +156,14 @@ function App() {
 
         {/* PRODUCTS SECTIONS */}
         <section className="section" id="gateaux">
-          <div className="section-head reveal visible">
+          <div className="section-head reveal">
             <div>
               <span className="cat-label">Premium Collection</span>
               <h2><em>Gateaux</em> Cakes</h2>
             </div>
             <a href="#" className="view-all">All Products →</a>
           </div>
-          <div className="products-grid reveal visible">
+          <div className="products-grid reveal">
             {gateauxData.map((cake, i) => (
               <ProductCard 
                 key={i} 
@@ -159,7 +175,7 @@ function App() {
             ))}
           </div>
 
-          <div className="discount-highlight reveal visible" style={{ marginTop: '32px' }}>
+          <div className="discount-highlight reveal" style={{ marginTop: '32px' }}>
             <div className="disc-badge">−4%<br /><span style={{ fontSize: '0.9rem' }}>OFF</span></div>
             <div className="disc-info">
               <h3>Weekly Special Discount</h3>
@@ -180,21 +196,21 @@ function App() {
         </section>
 
         <section className="section section-alt" id="birthday">
-          <div className="section-head reveal visible">
+          <div className="section-head reveal">
             <div>
               <span className="cat-label">Celebrate in Style</span>
               <h2><em>Birthday</em> Cakes</h2>
             </div>
             <a href="#" className="view-all">All Products →</a>
           </div>
-          <div className="promo-banner reveal visible">
+          <div className="promo-banner reveal">
             <div className="promo-text">
               <h3>Make Their Day Unforgettable</h3>
               <p>Custom birthday cakes designed just for them — with your message, your colours, your vision.</p>
             </div>
             <button className="btn-main" onClick={() => setIsCustomModalOpen(true)}>Order Custom →</button>
           </div>
-          <div className="products-grid reveal visible">
+          <div className="products-grid reveal">
             {birthdayData.map((cake, i) => (
               <ProductCard 
                 key={i} 
@@ -208,14 +224,14 @@ function App() {
         </section>
 
         <section className="section" id="designed">
-          <div className="section-head reveal visible">
+          <div className="section-head reveal">
             <div>
               <span className="cat-label">Artistic Creations</span>
               <h2><em>Designed</em> Cakes</h2>
             </div>
             <a href="#" className="view-all">All Products →</a>
           </div>
-          <div className="products-grid reveal visible">
+          <div className="products-grid reveal">
             {designedData.map((cake, i) => (
               <ProductCard 
                 key={i} 
@@ -229,14 +245,14 @@ function App() {
         </section>
 
         <section className="section section-alt" id="mega">
-          <div className="section-head reveal visible">
+          <div className="section-head reveal">
             <div>
               <span className="cat-label">Go Big or Go Home</span>
               <h2><em>Mega</em> Designed Cakes</h2>
             </div>
             <a href="#" className="view-all">All Products →</a>
           </div>
-          <div className="products-grid reveal visible">
+          <div className="products-grid reveal">
             {megaData.map((cake, i) => (
               <ProductCard 
                 key={i} 
@@ -250,14 +266,14 @@ function App() {
         </section>
 
         <section className="section" id="kids">
-          <div className="section-head reveal visible">
+          <div className="section-head reveal">
             <div>
               <span className="cat-label">Little Ones' Favourites</span>
               <h2>Cake <em>for Kids</em></h2>
             </div>
             <a href="#" className="view-all">All Products →</a>
           </div>
-          <div className="products-grid reveal visible">
+          <div className="products-grid reveal">
             {kidsData.map((cake, i) => (
               <ProductCard 
                 key={i} 
@@ -271,14 +287,14 @@ function App() {
         </section>
 
         <section className="section section-alt" id="print">
-          <div className="section-head reveal visible">
+          <div className="section-head reveal">
             <div>
               <span className="cat-label">Photo-Perfect</span>
               <h2><em>Printed</em> Cakes</h2>
             </div>
             <a href="#" className="view-all">All Products →</a>
           </div>
-          <div className="products-grid reveal visible">
+          <div className="products-grid reveal">
             {printData.map((cake, i) => (
               <ProductCard 
                 key={i} 

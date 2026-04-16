@@ -1425,6 +1425,16 @@ footer {
     margin: 0 12px;
   }
 
+  .logo {
+    font-size: 1.6rem;
+  }
+
+  .logo span {
+    font-size: 0.9rem;
+    display: block;
+    margin-top: -6px;
+  }
+
   .hero {
     grid-template-columns: 1fr;
     padding: 40px 20px;
@@ -1464,6 +1474,28 @@ footer {
   .cart-drawer {
     width: 100%;
     right: -100%;
+  }
+}
+
+@media(max-width:600px) {
+  .logo {
+    font-size: 1.4rem;
+  }
+  
+  .logo span {
+    display: none; /* Hide 'by Pabo' on very small screens to save space */
+  }
+
+  .search-bar {
+    display: none; /* Hide search bar on very small devices or move it? Let's hide it for now as per minimal designs */
+  }
+
+  .nav-icon-btn .nav-label {
+    display: none; /* Hide 'Cart', 'Wishlist' text, show only icons */
+  }
+
+  .nav-icon-btn {
+    padding: 8px;
   }
 }
 

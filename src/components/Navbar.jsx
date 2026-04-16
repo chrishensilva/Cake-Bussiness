@@ -25,13 +25,13 @@ const Navbar = ({ onOpenCart, onOpenCustomModal, cartCount, wishlistCount }) => 
         </div>
         <div className="nav-actions">
           <button className="nav-icon-btn" onClick={onOpenCustomModal}>
-            <span className="icon">🎨</span> Custom
+            <span className="icon">🎨</span> <span className="nav-label">Custom</span>
           </button>
           <button className="nav-icon-btn" id="wishlistNav">
             <span className="icon">❤️</span> <span id="wishlistCount">{wishlistCount}</span>
           </button>
           <button className="nav-icon-btn" onClick={onOpenCart} style={{ position: 'relative' }}>
-            <span className="icon">🛒</span> Cart
+            <span className="icon">🛒</span> <span className="nav-label">Cart</span>
             <span className="cart-count" id="cartCount">{cartCount}</span>
           </button>
         </div>

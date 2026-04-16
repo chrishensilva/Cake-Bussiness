@@ -9,7 +9,7 @@ const Reviews = () => {
 
   return (
     <section className="section section-alt">
-      <div className="section-head reveal visible">
+      <div className="section-head reveal">
         <div>
           <span className="cat-label">Happy Customers</span>
           <h2>What Our <em>Customers</em> Say</h2>
@@ -17,7 +17,7 @@ const Reviews = () => {
       </div>
       <div className="reviews-grid">
         {reviews.map((r, i) => (
-          <div key={i} className="review-card reveal visible">
+          <div key={i} className="review-card reveal">
             <div className="review-stars">★★★★★</div>
             <p className="review-text">{r.text}</p>
             <div className="reviewer">

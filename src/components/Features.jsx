@@ -12,7 +12,7 @@ const Features = () => {
 
   return (
     <section className="section">
-      <div className="section-head reveal visible">
+      <div className="section-head reveal">
         <div>
           <span className="cat-label">Why Choose Us</span>
           <h2>Made with <em>Love</em> & Expertise</h2>
@@ -20,7 +20,7 @@ const Features = () => {
       </div>
       <div className="features-grid">
         {feats.map((f, i) => (
-          <div key={i} className="feat-card reveal visible">
+          <div key={i} className="feat-card reveal">
             <span className="feat-icon">{f.icon}</span>
             <h4>{f.title}</h4>
             <p>{f.desc}</p>
