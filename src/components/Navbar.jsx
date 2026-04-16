@@ -18,7 +18,7 @@ const Navbar = ({ onOpenCart, onOpenCustomModal, cartCount, wishlistCount }) => 
 
       {/* MAIN NAV */}
       <nav>
-        <a href="#" className="logo">Cake Paradise<span> by Pabo</span></a>
+        <a href="#" className="logo">Warm Delights</a>
         <div className="search-bar">
           <input type="text" placeholder="Search for cakes…" id="searchInput" />
           <button>🔍</button>

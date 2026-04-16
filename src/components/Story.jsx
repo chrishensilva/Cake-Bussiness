@@ -10,7 +10,7 @@ const Story = () => {
       <div className="story-content">
         <span className="cat-label">Our Craft & Heritage</span>
         <h2>Baked with <em>Passion</em>, Crafted with Love</h2>
-        <p>Since 2013, Cake Paradise has been more than just a cakery. It started as a small kitchen project driven by the
+        <p>Since 2013, Warm Delights has been more than just a cakery. It started as a small kitchen project driven by the
           desire to bring authentic, high-quality artisanal cakes to Sri Lanka.</p>
         <p>Today, we continue that tradition by using only the finest natural ingredients, supporting local producers,
           and ensuring every cake that leaves our workshop is a masterpiece of flavor and design.</p>

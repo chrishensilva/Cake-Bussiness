@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="footer-grid">
         <div className="footer-brand">
           <a href="#" className="logo"
-            style={{ fontFamily: "'Cormorant Garamond',serif", fontSize: '1.8rem', fontWeight: 700, textDecoration: 'none', display: 'block', marginBottom: '14px', color: 'var(--pink-mid)' }}>Cake Paradise<span> by Pabo</span></a>
+            style={{ fontFamily: "'Cormorant Garamond',serif", fontSize: '1.8rem', fontWeight: 700, textDecoration: 'none', display: 'block', marginBottom: '14px', color: 'var(--pink-mid)' }}>Warm Delights</a>
           <p>Artisan cakes handcrafted with love and the finest ingredients, delivered fresh to your door across Sri
             Lanka.</p>
         </div>
@@ -43,7 +43,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="footer-bottom">
-        <p>© 2026 Cake Paradise by Pabo · All Rights Reserved</p>
+        <p>© 2026 Warm Delights · All Rights Reserved</p>
         <div className="social-links">
           <a href="#">📘</a>
           <a href="#">📸</a>

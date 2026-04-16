@@ -1483,7 +1483,7 @@ footer {
   }
   
   .logo span {
-    display: none; /* Hide 'by Pabo' on very small screens to save space */
+    display: none; /* Hide secondary branding on very small screens to save space */
   }
 
   .search-bar {

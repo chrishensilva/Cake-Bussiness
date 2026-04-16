@@ -33,7 +33,7 @@ export const megaData = [
   { name: 'Butterfly Bliss', cat: 'Mega Designed', weight: '2 Kg', price: 6500, emoji: '🦋', bg: 'berry' },
   { name: 'Sweetheart Doll', cat: 'Mega Designed', weight: '2 Kg', price: 7000, emoji: '💃', bg: '' },
   { name: 'Number One Celebration', cat: 'Mega Designed', weight: '2 Kg', price: 8999, emoji: '1️⃣', bg: 'gold', badge: 'new' },
-  { name: 'Pink Paradise Bears', cat: 'Mega Designed', weight: '2.5 Kg', price: 12600, emoji: '🐻', bg: 'berry' },
+  { name: 'Pink Delight Bears', cat: 'Mega Designed', weight: '2.5 Kg', price: 12600, emoji: '🐻', bg: 'berry' },
 ];
 
 export const kidsData = [
